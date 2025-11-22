@@ -1,0 +1,19 @@
+da api me4 le3ba f mtmlo4 be zeyada 3an ele fe file 3a4an mosta2bali
+
+#1 Step one
+one your terminal copy paste
+
+(.venv) $Env:KAGGLE_API_TOKEN = "key"
+Linux ---> (.venv) export KAGGLE_API_TOKEN=key
+
+
+
+#2 Step 2
+make sure your terminal is on ../../../../cancer_image/backend
+run pip install -r requirements.txt
+
+#3 step numero three
+run kaggle competitions download -c uw-madison-gi-tract-image-segmentation
+
+heybda2 download lel data, beta3 2-3 giga keda
+

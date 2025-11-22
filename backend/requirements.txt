@@ -1,0 +1,8 @@
+pandas
+numpy
+kaggle
+matplotlib
+opencv-python
+torch
+torchvision
+segmentation-models-pytorch
