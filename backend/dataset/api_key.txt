@@ -3,8 +3,8 @@ da api me4 le3ba f mtmlo4 be zeyada 3an ele fe file 3a4an mosta2bali
 #1 Step one
 one your terminal copy paste
 
-(.venv) $Env:KAGGLE_API_TOKEN = "key"
-Linux ---> (.venv) export KAGGLE_API_TOKEN=key
+$Env:KAGGLE_API_TOKEN = "key"
+Linux ---> export KAGGLE_API_TOKEN=key
 
 
 
