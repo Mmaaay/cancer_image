@@ -214,7 +214,16 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
-
+.venv_tf
 dataset/test
 dataset/train
+dataset/api_key.txt
 2d-model/models
+model-cnn/checkpoints
+model-cnn/visualize_prediction.py
+model-cnn/prediction_vis.png
+model-Ucnn/2d_model_checkpoints
+model-Ucnn/3d_model_checkpoints
+model-Ucnn/25d_model_checkpoints
+evaluate_cancer_detection.py
+find_positive_case.py

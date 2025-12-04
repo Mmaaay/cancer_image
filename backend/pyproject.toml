@@ -10,7 +10,8 @@ dependencies = [
     "opencv-python",
     "torch",
     "torchvision",
-    "segmentation-models-pytorch"
+    "segmentation-models-pytorch",
+    "tensorflow"
 ]
 
 [build-system]

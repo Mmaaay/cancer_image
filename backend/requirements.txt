@@ -4,6 +4,7 @@ kaggle
 matplotlib
 opencv-python
 torch
-#torchvision --index-url https://download.pytorch.org/whl/cu130 law 3andak cuda
 torchvision
 segmentation-models-pytorch
+tensorflow
+monai
